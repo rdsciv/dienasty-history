@@ -1,64 +1,126 @@
 import { useMemo } from 'react'
-import { barY, defineChart, dot, lineY } from '@tanstack/charts'
+import { barY, defineChart, dot, lineY, text } from '@tanstack/charts'
 import { Chart } from '@tanstack/charts/react'
 import { scaleBand } from '@tanstack/charts/scales/band'
 import { scaleLinear } from '@tanstack/charts/scales/linear'
-import { scaleOrdinal } from '@tanstack/charts/scales/ordinal'
 import { tooltip } from '@tanstack/charts/tooltip'
 import type { AllTime, ScoringPoint, TeamSeason } from '../data/types'
 import { ownerColor } from '../lib/format'
 
-export function TitleBar({ rows }: { rows: AllTime[] }) {
-  const data = useMemo(
+type RacePoint = {
+  owner: string
+  owner_id: string
+  season: number
+  cumWins: number
+}
+
+export function WinRace({
+  allTime,
+  teamSeasons,
+}: {
+  allTime: AllTime[]
+  teamSeasons: TeamSeason[]
+}) {
+  const top = useMemo(
     () =>
-      [...rows]
-        .filter((r) => r.seasons >= 2)
-        .sort((a, b) => b.titles - a.titles || b.win_pct - a.win_pct),
-    [rows],
+      [...allTime]
+        .filter((r) => r.seasons >= 5)
+        .sort((a, b) => b.wins - a.wins)
+        .slice(0, 4),
+    [allTime],
   )
+  const topNames = top.map((r) => r.owner)
+  const points = useMemo(() => {
+    const out: RacePoint[] = []
+    for (const rec of top) {
+      let cum = 0
+      for (const row of teamSeasons
+        .filter((r) => r.complete && r.owner_id === rec.owner_id)
+        .sort((a, b) => a.season - b.season)) {
+        cum += row.wins
+        out.push({
+          owner: rec.owner,
+          owner_id: rec.owner_id,
+          season: row.season,
+          cumWins: cum,
+        })
+      }
+    }
+    return out
+  }, [teamSeasons, top])
+
+  const last = useMemo(
+    () =>
+      top
+        .map((rec) => points.filter((p) => p.owner_id === rec.owner_id).at(-1))
+        .filter((p): p is RacePoint => Boolean(p)),
+    [points, top],
+  )
+
   const definition = useMemo(
     () =>
       defineChart({
         marks: [
-          barY(data, {
-            id: 'titles',
-            key: 'owner',
-            x: 'owner',
-            y: 'titles',
+          lineY(points, {
+            id: 'race',
+            x: 'season',
+            y: 'cumWins',
+            z: 'owner',
             color: 'owner',
+            strokeWidth: 2.2,
+          }),
+          dot(points, {
+            id: 'race-dots',
+            x: 'season',
+            y: 'cumWins',
+            color: 'owner',
+            r: 3.5,
+          }),
+          text(last, {
+            id: 'race-labels',
+            x: 'season',
+            y: 'cumWins',
+            text: 'owner',
+            color: 'owner',
+            fontSize: 11,
+            dx: 8,
+            anchor: 'start',
           }),
         ],
         x: {
-          scale: () => scaleBand<string>().padding(0.28),
-          axis: { label: 'Owner' },
+          scale: scaleLinear,
+          axis: {
+            label: 'Season',
+            ticks: { format: (v) => String(Math.round(Number(v))) },
+          },
         },
         y: {
           scale: scaleLinear,
           nice: true,
           grid: true,
-          axis: { label: 'Titles' },
+          axis: { label: 'Cumulative regular-season wins' },
         },
         color: {
-          domain: data.map((d) => d.owner),
-          range: data.map((d) => ownerColor(d.owner)),
+          domain: topNames,
+          range: topNames.map(ownerColor),
         },
         tooltip: {
           use: tooltip,
           items: [
             { field: 'owner', label: 'Owner' },
-            { field: 'titles', label: 'Titles' },
-            { field: 'playoffs', label: 'Playoffs' },
+            { field: 'season', label: 'Through' },
+            { field: 'cumWins', label: 'Wins so far' },
           ],
         },
       }),
-    [data],
+    [points, last, topNames],
   )
   return (
     <Chart
       definition={definition}
       height={280}
       initialWidth={560}
-      ariaLabel="Championships by owner across complete DieNasty seasons"
+      ariaLabel="Cumulative regular-season wins for the four winningest five-year owners. NewtonsLaws stays ahead of TheBossHog24 on the win ledger."
     />
   )
 }
@@ -126,16 +188,35 @@ export function WinPctBar({ rows }: { rows: AllTime[] }) {
       definition={definition}
       height={280}
       initialWidth={560}
-      ariaLabel="Regular-season win percentage by owner, all complete seasons"
+      ariaLabel="Regular-season win percentage by owner. NewtonsLaws leads TheBossHog24."
     />
   )
 }
 
 export function LuckScatter({ rows }: { rows: AllTime[] }) {
+  const xs = rows.map((r) => r.expected_wins)
+  const ys = rows.map((r) => r.wins)
+  const lo = Math.min(...xs, ...ys)
+  const hi = Math.max(...xs, ...ys)
+  const diag = [
+    { expected_wins: lo, wins: lo },
+    { expected_wins: hi, wins: hi },
+  ]
+  const labels = rows.filter((r) =>
+    ['NewtonsLaws', 'TerracottaAndroid', 'LunarMooners'].includes(r.owner),
+  )
   const definition = useMemo(
     () =>
       defineChart({
         marks: [
+          lineY(diag, {
+            id: 'fair',
+            x: 'expected_wins',
+            y: 'wins',
+            stroke: '#8a7460',
+            strokeWidth: 1.2,
+            strokeDasharray: '4 3',
+          }),
           dot(rows, {
             id: 'luck',
             key: 'owner',
@@ -146,6 +227,16 @@ export function LuckScatter({ rows }: { rows: AllTime[] }) {
             fillOpacity: 0.88,
             stroke: 'currentColor',
             strokeOpacity: 0.35,
+          }),
+          text(labels, {
+            id: 'luck-labels',
+            x: 'expected_wins',
+            y: 'wins',
+            text: 'owner',
+            color: 'owner',
+            fontSize: 11,
+            dy: -10,
+            anchor: 'middle',
           }),
         ],
         x: {
@@ -167,22 +258,27 @@ export function LuckScatter({ rows }: { rows: AllTime[] }) {
         tooltip: {
           use: tooltip,
           items: [
-            { field: 'owner', label: 'Owner' },
-            { field: 'wins', label: 'Actual W' },
-            { field: 'expected_wins', label: 'Expected W' },
-            { field: 'luck', label: 'Luck' },
-            { field: 'titles', label: 'Titles' },
+            {
+              id: 'who',
+              label: 'Point',
+              text: (p) =>
+                'owner' in p.datum && typeof p.datum.owner === 'string'
+                  ? p.datum.owner
+                  : 'Fair line (actual = expected)',
+            },
+            { field: 'wins', label: 'Actual / y' },
+            { field: 'expected_wins', label: 'Expected / x' },
           ],
         },
       }),
-    [rows],
+    [rows, diag, labels],
   )
   return (
     <Chart
       definition={definition}
       height={280}
       initialWidth={560}
-      ariaLabel="Actual regular-season wins versus all-play expected wins. Points above the diagonal were lucky."
+      ariaLabel="Actual wins versus all-play expected wins. Dashed diagonal is fair. NewtonsLaws is above it; TerracottaAndroid and LunarMooners are below. Larger dots have more titles."
     />
   )
 }
@@ -251,38 +347,60 @@ export function ScoringLines({ rows }: { rows: ScoringPoint[] }) {
       definition={definition}
       height={300}
       initialWidth={720}
-      ariaLabel="League scoring envelope by season: high, average, and low regular-season points for"
+      ariaLabel="League scoring envelope: high, average, and low regular-season points for, 2021–2025"
     />
   )
 }
 
-export function PlaceDots({ rows }: { rows: TeamSeason[] }) {
+export function PlaceDots({
+  rows,
+  names,
+}: {
+  rows: TeamSeason[]
+  names: Record<string, string>
+}) {
+  const veterans = useMemo(() => {
+    const n = new Map<string, number>()
+    for (const r of rows) {
+      if (r.complete && r.owner_id) n.set(r.owner_id, (n.get(r.owner_id) ?? 0) + 1)
+    }
+    return [...n.entries()].filter(([, c]) => c >= 5).map(([id]) => id)
+  }, [rows])
   const data = useMemo(
     () =>
       rows
-        .filter((r) => r.complete && r.place != null)
+        .filter(
+          (r) =>
+            r.complete && r.place != null && r.owner_id && veterans.includes(r.owner_id),
+        )
         .map((r) => ({
           ...r,
-          ownerCanon: r.owner,
+          ownerCanon: names[r.owner_id ?? ''] ?? r.owner,
         })),
-    [rows],
+    [rows, veterans, names],
   )
-  const owners = useMemo(
-    () => [...new Set(data.map((d) => d.ownerCanon))],
-    [data],
-  )
+  const vetNames = veterans.map((id) => names[id] ?? id)
   const definition = useMemo(
     () =>
       defineChart({
         marks: [
+          lineY(data, {
+            id: 'place-lines',
+            x: 'season',
+            y: 'place',
+            z: 'ownerCanon',
+            color: 'ownerCanon',
+            strokeWidth: 1.6,
+            strokeOpacity: 0.85,
+          }),
           dot(data, {
             id: 'place',
             key: 'id',
             x: 'season',
             y: 'place',
-            color: 'owner',
-            r: (d) => (d.champion ? 8 : 5),
-            fillOpacity: 0.9,
+            color: 'ownerCanon',
+            r: (d) => (d.champion ? 8 : 4.5),
+            fillOpacity: 0.95,
           }),
         ],
         x: {
@@ -300,14 +418,13 @@ export function PlaceDots({ rows }: { rows: TeamSeason[] }) {
           axis: { label: 'Finish (1 = champ)' },
         },
         color: {
-          scale: scaleOrdinal,
-          domain: owners,
-          range: owners.map(ownerColor),
+          domain: vetNames,
+          range: vetNames.map(ownerColor),
         },
         tooltip: {
           use: tooltip,
           items: [
-            { field: 'owner', label: 'Owner' },
+            { field: 'ownerCanon', label: 'Owner' },
             { field: 'season', label: 'Year' },
             { field: 'place', label: 'Finish' },
             {
@@ -318,14 +435,14 @@ export function PlaceDots({ rows }: { rows: TeamSeason[] }) {
           ],
         },
       }),
-    [data, owners],
+    [data, vetNames],
   )
   return (
     <Chart
       definition={definition}
       height={300}
       initialWidth={720}
-      ariaLabel="Final standing by owner and season. Lower is better. Larger dots are champions."
+      ariaLabel="Finish path for five-year owners. Y is inverted so champions sit at the top. TheBossHog24 is a flat line at first and second. Larger dots are titles."
     />
   )
 }

@@ -391,6 +391,10 @@ table.pivot {
 .matrix th {
   background: var(--color-paper-2);
   font-weight: 500;
+  font-size: 0.65rem;
+  white-space: normal;
+  max-width: 5.5rem;
+  line-height: 1.2;
 }
 
 .matrix .name {

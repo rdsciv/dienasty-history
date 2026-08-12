@@ -4,8 +4,8 @@ import {
   LuckScatter,
   PlaceDots,
   ScoringLines,
-  TitleBar,
   WinPctBar,
+  WinRace,
 } from './components/Charts'
 import { fmt, fmt1, ordinal, pct, record } from './lib/format'
 import type { History } from './data/types'
@@ -165,13 +165,14 @@ export default function App() {
         <h2>Where the trophies, wins, and luck actually sit.</h2>
         <div className="charts">
           <div className="chart-card">
-            <h3>The cup is not shared</h3>
+            <h3>The win race is not the cup race</h3>
             <p>
-              Four of five titles belong to one roster. NewtonsLaws is the
-              only other name on the plate.
+              Cumulative regular-season wins, four five-year owners.
+              NewtonsLaws stays ahead on the ledger. Hog still has the
+              four titles.
             </p>
             <div className="chart-shell">
-              <TitleBar rows={data.allTime} />
+              <WinRace allTime={data.allTime} teamSeasons={data.teamSeasons} />
             </div>
           </div>
           <div className="chart-card">
@@ -187,9 +188,9 @@ export default function App() {
           <div className="chart-card">
             <h3>Luck is a real axis</h3>
             <p>
-              Expected wins come from all-play (beat N−1 scores each week).
-              NewtonsLaws sits above the diagonal; TerracottaAndroid and
-              LunarMooners sit below. Dot size is titles.
+              Dashed line is fair (actual = expected). NewtonsLaws is above
+              it; TerracottaAndroid and LunarMooners are below. Dot size is
+              titles.
             </p>
             <div className="chart-shell">
               <LuckScatter rows={data.allTime} />
@@ -210,11 +211,11 @@ export default function App() {
           <div className="chart-card span-2">
             <h3>Finish, year by year</h3>
             <p>
-              Y is inverted so champions sit at the top. Hog almost never
-              leaves the first two rows. Larger dots are titles.
+              Paths for the six five-year owners. Y inverted: Hog is a
+              nearly flat line at 1–2. Larger dots are titles.
             </p>
             <div className="chart-shell chart-shell--wide">
-              <PlaceDots rows={data.teamSeasons} />
+              <PlaceDots rows={data.teamSeasons} names={nameById} />
             </div>
           </div>
         </div>
@@ -233,7 +234,7 @@ export default function App() {
               <tr>
                 <th className="name" />
                 {h2hOwners.map((id) => (
-                  <th key={id}>{nameById[id]?.slice(0, 8)}</th>
+                  <th key={id}>{nameById[id]}</th>
                 ))}
               </tr>
             </thead>
