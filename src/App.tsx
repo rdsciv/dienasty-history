@@ -280,6 +280,7 @@ export default function App() {
                         <span>
                           {r.ownerCanon}
                           {r.you ? ' · you' : ''}
+                          {r.inferred_owner ? ' · prior owner' : ''}
                         </span>
                         <span>{record(r.wins, r.losses)}</span>
                         <span>{fmt1.format(r.pf)}</span>
@@ -296,8 +297,10 @@ export default function App() {
         DieNasty Almanac · source {data.source} · league IDs chained 2021
         735324790000373760 → 2026 1347079141551247360 · regular season is
         weeks 1–14 reconstructed from matchup objects · Sleeper roster
-        fpts includes playoffs and is kept as a check column, not the
-        standing · luck = H2H wins − (all-play wins / 9) · 2026 is in
+        fpts is a check column and here matches regular-season PF · 2023
+        rosters 2 and 7 had null owners and are attributed to the prior
+        holders (JKaf, dviera) · places 7–10 come from the losers
+        bracket · luck = H2H wins − (all-play wins / 9) · 2026 is in
         preseason and is withheld from every rate · MFL-era DieNasty was
         not recovered from public API IDs 65353 / 33841 · charts are
         TanStack Charts 0.11 · table is TanStack Table 9 grouping /

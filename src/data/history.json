@@ -87,7 +87,7 @@
     "unluckiest": "TerracottaAndroid",
     "unluckiest_luck": -5.67,
     "highest_ppg": "dviera",
-    "highest_ppg_value": 137.37,
+    "highest_ppg_value": 133.44,
     "title_leader": "TheBossHog24",
     "title_leader_count": 4,
     "total_regular_games": 350,
@@ -594,7 +594,7 @@
       "league_id": "735324790000373760",
       "roster_id": 1,
       "owner_id": "208190721998462976",
-      "owner": "LunarMooner",
+      "owner": "LunarMooners",
       "team_name": "Lunar Mooners",
       "wins": 7,
       "losses": 7,
@@ -622,7 +622,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 2,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2021-2",
@@ -658,7 +659,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 1,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2021-3",
@@ -694,7 +696,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2021-4",
@@ -725,12 +728,13 @@
       "weekly_highs": 1,
       "weekly_lows": 1,
       "seed": 10,
-      "place": 10,
+      "place": 8,
       "made_playoffs": false,
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2021-5",
@@ -738,7 +742,7 @@
       "league_id": "735324790000373760",
       "roster_id": 5,
       "owner_id": "736740179158638592",
-      "owner": "MacJonesIsELITE",
+      "owner": "TheHerdsman",
       "team_name": "MacJonesIsELITE",
       "wins": 6,
       "losses": 8,
@@ -761,12 +765,13 @@
       "weekly_highs": 0,
       "weekly_lows": 0,
       "seed": 7,
-      "place": 7,
+      "place": 10,
       "made_playoffs": false,
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2021-6",
@@ -797,12 +802,13 @@
       "weekly_highs": 0,
       "weekly_lows": 1,
       "seed": 8,
-      "place": 8,
+      "place": 7,
       "made_playoffs": false,
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2021-7",
@@ -838,7 +844,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2021-8",
@@ -874,7 +881,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 2,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2021-9",
@@ -910,7 +918,8 @@
       "champion": false,
       "runner_up": true,
       "trades": 1,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2021-10",
@@ -946,7 +955,8 @@
       "champion": true,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2022-1",
@@ -954,7 +964,7 @@
       "league_id": "784551515133165568",
       "roster_id": 1,
       "owner_id": "208190721998462976",
-      "owner": "LunarMooner",
+      "owner": "LunarMooners",
       "team_name": "Lunar Mooners",
       "wins": 6,
       "losses": 8,
@@ -982,7 +992,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 4,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2022-2",
@@ -1018,7 +1029,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 6,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2022-3",
@@ -1054,7 +1066,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 2,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2022-4",
@@ -1090,7 +1103,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2022-5",
@@ -1098,7 +1112,7 @@
       "league_id": "784551515133165568",
       "roster_id": 5,
       "owner_id": "736740179158638592",
-      "owner": "MacJonesIsELITE",
+      "owner": "TheHerdsman",
       "team_name": "MacJonesIsELITE",
       "wins": 7,
       "losses": 7,
@@ -1126,7 +1140,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 1,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2022-6",
@@ -1162,7 +1177,8 @@
       "champion": false,
       "runner_up": true,
       "trades": 1,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2022-7",
@@ -1198,7 +1214,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 6,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2022-8",
@@ -1234,7 +1251,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 5,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2022-9",
@@ -1270,7 +1288,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 5,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2022-10",
@@ -1306,7 +1325,8 @@
       "champion": true,
       "runner_up": false,
       "trades": 2,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2023-1",
@@ -1314,7 +1334,7 @@
       "league_id": "971886079643103232",
       "roster_id": 1,
       "owner_id": "208190721998462976",
-      "owner": "LunarMooner",
+      "owner": "LunarMooners",
       "team_name": "Lunar Mooners",
       "wins": 6,
       "losses": 8,
@@ -1342,16 +1362,17 @@
       "champion": false,
       "runner_up": false,
       "trades": 4,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2023-2",
       "season": 2023,
       "league_id": "971886079643103232",
       "roster_id": 2,
-      "owner_id": null,
-      "owner": "Roster 2",
-      "team_name": "Roster 2",
+      "owner_id": "735398543094902784",
+      "owner": "JKaf",
+      "team_name": "JKaf",
       "wins": 6,
       "losses": 8,
       "ties": 0,
@@ -1373,12 +1394,13 @@
       "weekly_highs": 1,
       "weekly_lows": 1,
       "seed": 9,
-      "place": 9,
+      "place": 10,
       "made_playoffs": false,
       "champion": false,
       "runner_up": false,
       "trades": 9,
-      "complete": true
+      "complete": true,
+      "inferred_owner": true
     },
     {
       "id": "2023-3",
@@ -1414,7 +1436,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2023-4",
@@ -1422,7 +1445,7 @@
       "league_id": "971886079643103232",
       "roster_id": 4,
       "owner_id": "971886562126381056",
-      "owner": "LeSchefter",
+      "owner": "Nguyensanityyy",
       "team_name": "LeSchefter",
       "wins": 7,
       "losses": 7,
@@ -1450,7 +1473,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 3,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2023-5",
@@ -1458,7 +1482,7 @@
       "league_id": "971886079643103232",
       "roster_id": 5,
       "owner_id": "736740179158638592",
-      "owner": "MacJonesIsELITE",
+      "owner": "TheHerdsman",
       "team_name": "MacJonesIsNOTElite",
       "wins": 7,
       "losses": 7,
@@ -1486,7 +1510,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 3,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2023-6",
@@ -1522,16 +1547,17 @@
       "champion": false,
       "runner_up": false,
       "trades": 2,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2023-7",
       "season": 2023,
       "league_id": "971886079643103232",
       "roster_id": 7,
-      "owner_id": null,
-      "owner": "Roster 7",
-      "team_name": "Roster 7",
+      "owner_id": "469960336426921984",
+      "owner": "dviera",
+      "team_name": "dviera",
       "wins": 8,
       "losses": 6,
       "ties": 0,
@@ -1558,7 +1584,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 5,
-      "complete": true
+      "complete": true,
+      "inferred_owner": true
     },
     {
       "id": "2023-8",
@@ -1594,7 +1621,8 @@
       "champion": true,
       "runner_up": false,
       "trades": 5,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2023-9",
@@ -1625,12 +1653,13 @@
       "weekly_highs": 0,
       "weekly_lows": 3,
       "seed": 10,
-      "place": 10,
+      "place": 9,
       "made_playoffs": false,
       "champion": false,
       "runner_up": false,
       "trades": 8,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2023-10",
@@ -1666,7 +1695,8 @@
       "champion": false,
       "runner_up": true,
       "trades": 1,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2024-1",
@@ -1674,7 +1704,7 @@
       "league_id": "1103127196794810368",
       "roster_id": 1,
       "owner_id": "208190721998462976",
-      "owner": "LunarMooner",
+      "owner": "LunarMooners",
       "team_name": "Lunar Mooners",
       "wins": 2,
       "losses": 12,
@@ -1697,12 +1727,13 @@
       "weekly_highs": 0,
       "weekly_lows": 2,
       "seed": 10,
-      "place": 10,
+      "place": 9,
       "made_playoffs": false,
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2024-2",
@@ -1738,7 +1769,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 2,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2024-3",
@@ -1769,12 +1801,13 @@
       "weekly_highs": 0,
       "weekly_lows": 0,
       "seed": 8,
-      "place": 8,
+      "place": 10,
       "made_playoffs": false,
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2024-4",
@@ -1782,7 +1815,7 @@
       "league_id": "1103127196794810368",
       "roster_id": 4,
       "owner_id": "971886562126381056",
-      "owner": "LeSchefter",
+      "owner": "Nguyensanityyy",
       "team_name": "LeSchefter",
       "wins": 7,
       "losses": 7,
@@ -1810,7 +1843,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 1,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2024-5",
@@ -1818,7 +1852,7 @@
       "league_id": "1103127196794810368",
       "roster_id": 5,
       "owner_id": "736740179158638592",
-      "owner": "MacJonesIsELITE",
+      "owner": "TheHerdsman",
       "team_name": "TheHerdsmen",
       "wins": 9,
       "losses": 5,
@@ -1846,7 +1880,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2024-6",
@@ -1877,12 +1912,13 @@
       "weekly_highs": 0,
       "weekly_lows": 0,
       "seed": 7,
-      "place": 7,
+      "place": 8,
       "made_playoffs": false,
       "champion": false,
       "runner_up": false,
       "trades": 1,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2024-7",
@@ -1918,7 +1954,8 @@
       "champion": false,
       "runner_up": true,
       "trades": 2,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2024-8",
@@ -1954,7 +1991,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 3,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2024-9",
@@ -1985,12 +2023,13 @@
       "weekly_highs": 1,
       "weekly_lows": 4,
       "seed": 9,
-      "place": 9,
+      "place": 7,
       "made_playoffs": false,
       "champion": false,
       "runner_up": false,
       "trades": 2,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2024-10",
@@ -2026,7 +2065,8 @@
       "champion": true,
       "runner_up": false,
       "trades": 3,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2025-1",
@@ -2034,7 +2074,7 @@
       "league_id": "1240792189223587840",
       "roster_id": 1,
       "owner_id": "208190721998462976",
-      "owner": "LunarMooner",
+      "owner": "LunarMooners",
       "team_name": "Lunar Mooners",
       "wins": 3,
       "losses": 11,
@@ -2062,7 +2102,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 1,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2025-2",
@@ -2098,7 +2139,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 5,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2025-3",
@@ -2134,7 +2176,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2025-4",
@@ -2142,7 +2185,7 @@
       "league_id": "1240792189223587840",
       "roster_id": 4,
       "owner_id": "971886562126381056",
-      "owner": "LeSchefter",
+      "owner": "Nguyensanityyy",
       "team_name": "LeSchefter",
       "wins": 5,
       "losses": 9,
@@ -2170,7 +2213,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 3,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2025-5",
@@ -2206,7 +2250,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 2,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2025-6",
@@ -2242,7 +2287,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 7,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2025-7",
@@ -2278,7 +2324,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 2,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2025-8",
@@ -2314,7 +2361,8 @@
       "champion": false,
       "runner_up": true,
       "trades": 4,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2025-9",
@@ -2350,7 +2398,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 6,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2025-10",
@@ -2386,7 +2435,8 @@
       "champion": true,
       "runner_up": false,
       "trades": 2,
-      "complete": true
+      "complete": true,
+      "inferred_owner": false
     },
     {
       "id": "2026-1",
@@ -2422,7 +2472,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 2,
-      "complete": false
+      "complete": false,
+      "inferred_owner": false
     },
     {
       "id": "2026-2",
@@ -2458,7 +2509,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 4,
-      "complete": false
+      "complete": false,
+      "inferred_owner": false
     },
     {
       "id": "2026-3",
@@ -2494,7 +2546,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": false
+      "complete": false,
+      "inferred_owner": false
     },
     {
       "id": "2026-4",
@@ -2530,7 +2583,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": false
+      "complete": false,
+      "inferred_owner": false
     },
     {
       "id": "2026-5",
@@ -2566,7 +2620,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": false
+      "complete": false,
+      "inferred_owner": false
     },
     {
       "id": "2026-6",
@@ -2602,7 +2657,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 1,
-      "complete": false
+      "complete": false,
+      "inferred_owner": false
     },
     {
       "id": "2026-7",
@@ -2638,7 +2694,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": false
+      "complete": false,
+      "inferred_owner": false
     },
     {
       "id": "2026-8",
@@ -2674,7 +2731,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 2,
-      "complete": false
+      "complete": false,
+      "inferred_owner": false
     },
     {
       "id": "2026-9",
@@ -2710,7 +2768,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 3,
-      "complete": false
+      "complete": false,
+      "inferred_owner": false
     },
     {
       "id": "2026-10",
@@ -2746,7 +2805,8 @@
       "champion": false,
       "runner_up": false,
       "trades": 0,
-      "complete": false
+      "complete": false,
+      "inferred_owner": false
     }
   ],
   "allTime": [
@@ -2846,29 +2906,30 @@
     {
       "owner_id": "469960336426921984",
       "owner": "dviera",
-      "seasons": 2,
-      "wins": 15,
-      "losses": 13,
+      "seasons": 3,
+      "wins": 23,
+      "losses": 19,
       "ties": 0,
-      "pf": 3846.28,
-      "pa": 3526.18,
-      "playoffs": 2,
+      "pf": 5604.54,
+      "pa": 5231.12,
+      "playoffs": 3,
       "titles": 0,
       "runner_ups": 0,
-      "expected_wins": 17.56,
-      "weekly_highs": 4,
-      "weekly_lows": 3,
+      "expected_wins": 26.23,
+      "weekly_highs": 7,
+      "weekly_lows": 4,
       "best_place": 3,
       "worst_place": 4,
       "places": [
         3,
+        4,
         4
       ],
-      "ppg": 137.37,
-      "win_pct": 0.5357,
-      "luck": -2.56,
+      "ppg": 133.44,
+      "win_pct": 0.5476,
+      "luck": -3.23,
       "playoff_rate": 1.0,
-      "avg_place": 3.5,
+      "avg_place": 3.67,
       "title_rate": 0.0,
       "rank": 4
     },
@@ -2888,9 +2949,9 @@
       "weekly_highs": 7,
       "weekly_lows": 7,
       "best_place": 3,
-      "worst_place": 7,
+      "worst_place": 10,
       "places": [
-        7,
+        10,
         5,
         3,
         3,
@@ -2900,7 +2961,7 @@
       "win_pct": 0.5143,
       "luck": 0.1,
       "playoff_rate": 0.8,
-      "avg_place": 4.4,
+      "avg_place": 5.0,
       "title_rate": 0.0,
       "rank": 5
     },
@@ -2920,19 +2981,19 @@
       "weekly_highs": 5,
       "weekly_lows": 4,
       "best_place": 5,
-      "worst_place": 8,
+      "worst_place": 10,
       "places": [
         6,
         7,
         6,
-        8,
+        10,
         5
       ],
       "ppg": 121.24,
       "win_pct": 0.4857,
       "luck": -0.55,
       "playoff_rate": 0.6,
-      "avg_place": 6.4,
+      "avg_place": 6.8,
       "title_rate": 0.0,
       "rank": 6
     },
@@ -3013,10 +3074,10 @@
       "best_place": 2,
       "worst_place": 10,
       "places": [
-        8,
+        7,
         2,
         7,
-        7,
+        8,
         10
       ],
       "ppg": 122.47,
@@ -3030,29 +3091,30 @@
     {
       "owner_id": "735398543094902784",
       "owner": "JKaf",
-      "seasons": 2,
-      "wins": 11,
-      "losses": 17,
+      "seasons": 3,
+      "wins": 17,
+      "losses": 25,
       "ties": 0,
-      "pf": 3041.2,
-      "pa": 3347.96,
+      "pf": 4677.7,
+      "pa": 5014.1,
       "playoffs": 0,
       "titles": 0,
       "runner_ups": 0,
-      "expected_wins": 7.77,
-      "weekly_highs": 0,
-      "weekly_lows": 4,
+      "expected_wins": 13.77,
+      "weekly_highs": 1,
+      "weekly_lows": 5,
       "best_place": 8,
-      "worst_place": 9,
+      "worst_place": 10,
       "places": [
         9,
-        8
+        8,
+        10
       ],
-      "ppg": 108.61,
-      "win_pct": 0.3929,
+      "ppg": 111.37,
+      "win_pct": 0.4048,
       "luck": 3.23,
       "playoff_rate": 0.0,
-      "avg_place": 8.5,
+      "avg_place": 9.0,
       "title_rate": 0.0,
       "rank": 10
     },
@@ -3076,15 +3138,15 @@
       "places": [
         2,
         10,
-        10,
         9,
+        7,
         6
       ],
       "ppg": 117.88,
       "win_pct": 0.3857,
       "luck": -3.33,
       "playoff_rate": 0.4,
-      "avg_place": 7.4,
+      "avg_place": 6.8,
       "title_rate": 0.0,
       "rank": 11
     },
@@ -3103,17 +3165,17 @@
       "expected_wins": 10.55,
       "weekly_highs": 1,
       "weekly_lows": 3,
-      "best_place": 9,
-      "worst_place": 10,
+      "best_place": 8,
+      "worst_place": 9,
       "places": [
-        10,
+        8,
         9
       ],
       "ppg": 114.91,
       "win_pct": 0.3571,
       "luck": -0.55,
       "playoff_rate": 0.0,
-      "avg_place": 9.5,
+      "avg_place": 8.5,
       "title_rate": 0.0,
       "rank": 12
     },
@@ -3133,19 +3195,19 @@
       "weekly_highs": 3,
       "weekly_lows": 5,
       "best_place": 4,
-      "worst_place": 10,
+      "worst_place": 9,
       "places": [
         4,
         6,
         8,
-        10,
+        9,
         9
       ],
       "ppg": 115.01,
       "win_pct": 0.3429,
       "luck": -4.1,
       "playoff_rate": 0.4,
-      "avg_place": 7.4,
+      "avg_place": 7.2,
       "title_rate": 0.0,
       "rank": 13
     }
@@ -4849,7 +4911,7 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 10,
-      "a_owner": null,
+      "a_owner": "735398543094902784",
       "b_owner": "738625654446321664",
       "a_pts": 134.74,
       "b_pts": 77.98,
@@ -4862,7 +4924,7 @@
       "a_roster": 3,
       "b_roster": 7,
       "a_owner": "735662518403526656",
-      "b_owner": null,
+      "b_owner": "469960336426921984",
       "a_pts": 70.02,
       "b_pts": 156.34,
       "winner_roster": 7
@@ -4909,7 +4971,7 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 10,
-      "a_owner": null,
+      "a_owner": "735398543094902784",
       "b_owner": "738625654446321664",
       "a_pts": 123.82,
       "b_pts": 139.18,
@@ -4922,7 +4984,7 @@
       "a_roster": 3,
       "b_roster": 7,
       "a_owner": "735662518403526656",
-      "b_owner": null,
+      "b_owner": "469960336426921984",
       "a_pts": 149.26,
       "b_pts": 97.26,
       "winner_roster": 3
@@ -4969,7 +5031,7 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 5,
-      "a_owner": null,
+      "a_owner": "735398543094902784",
       "b_owner": "736740179158638592",
       "a_pts": 149.86,
       "b_pts": 118.96,
@@ -5006,7 +5068,7 @@
       "a_roster": 6,
       "b_roster": 7,
       "a_owner": "737203839224209408",
-      "b_owner": null,
+      "b_owner": "469960336426921984",
       "a_pts": 132.26,
       "b_pts": 152.48,
       "winner_roster": 7
@@ -5029,7 +5091,7 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 4,
-      "a_owner": null,
+      "a_owner": "735398543094902784",
       "b_owner": "971886562126381056",
       "a_pts": 147.98,
       "b_pts": 123.96,
@@ -5065,7 +5127,7 @@
       "matchup_id": 4,
       "a_roster": 7,
       "b_roster": 9,
-      "a_owner": null,
+      "a_owner": "469960336426921984",
       "b_owner": "730604777494437888",
       "a_pts": 139.52,
       "b_pts": 111.98,
@@ -5089,7 +5151,7 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 3,
-      "a_owner": null,
+      "a_owner": "735398543094902784",
       "b_owner": "735662518403526656",
       "a_pts": 124.62,
       "b_pts": 146.06,
@@ -5125,7 +5187,7 @@
       "matchup_id": 2,
       "a_roster": 7,
       "b_roster": 10,
-      "a_owner": null,
+      "a_owner": "469960336426921984",
       "b_owner": "738625654446321664",
       "a_pts": 66.2,
       "b_pts": 135.78,
@@ -5149,8 +5211,8 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 7,
-      "a_owner": null,
-      "b_owner": null,
+      "a_owner": "735398543094902784",
+      "b_owner": "469960336426921984",
       "a_pts": 113.62,
       "b_pts": 130.14,
       "winner_roster": 7
@@ -5209,7 +5271,7 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 5,
-      "a_owner": null,
+      "a_owner": "735398543094902784",
       "b_owner": "736740179158638592",
       "a_pts": 105.44,
       "b_pts": 116.08,
@@ -5246,7 +5308,7 @@
       "a_roster": 6,
       "b_roster": 7,
       "a_owner": "737203839224209408",
-      "b_owner": null,
+      "b_owner": "469960336426921984",
       "a_pts": 138.76,
       "b_pts": 154.5,
       "winner_roster": 7
@@ -5269,7 +5331,7 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 4,
-      "a_owner": null,
+      "a_owner": "735398543094902784",
       "b_owner": "971886562126381056",
       "a_pts": 96.66,
       "b_pts": 119.92,
@@ -5305,7 +5367,7 @@
       "matchup_id": 4,
       "a_roster": 7,
       "b_roster": 9,
-      "a_owner": null,
+      "a_owner": "469960336426921984",
       "b_owner": "730604777494437888",
       "a_pts": 141.88,
       "b_pts": 108.1,
@@ -5329,7 +5391,7 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 3,
-      "a_owner": null,
+      "a_owner": "735398543094902784",
       "b_owner": "735662518403526656",
       "a_pts": 82.5,
       "b_pts": 110.66,
@@ -5365,7 +5427,7 @@
       "matchup_id": 2,
       "a_roster": 7,
       "b_roster": 10,
-      "a_owner": null,
+      "a_owner": "469960336426921984",
       "b_owner": "738625654446321664",
       "a_pts": 129.62,
       "b_pts": 130.32,
@@ -5389,8 +5451,8 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 7,
-      "a_owner": null,
-      "b_owner": null,
+      "a_owner": "735398543094902784",
+      "b_owner": "469960336426921984",
       "a_pts": 150.58,
       "b_pts": 97.92,
       "winner_roster": 2
@@ -5449,7 +5511,7 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 8,
-      "a_owner": null,
+      "a_owner": "735398543094902784",
       "b_owner": "738609683149025280",
       "a_pts": 95.22,
       "b_pts": 146.4,
@@ -5474,7 +5536,7 @@
       "a_roster": 4,
       "b_roster": 7,
       "a_owner": "971886562126381056",
-      "b_owner": null,
+      "b_owner": "469960336426921984",
       "a_pts": 88.46,
       "b_pts": 136.04,
       "winner_roster": 7
@@ -5498,7 +5560,7 @@
       "a_roster": 1,
       "b_roster": 2,
       "a_owner": "208190721998462976",
-      "b_owner": null,
+      "b_owner": "735398543094902784",
       "a_pts": 144.96,
       "b_pts": 94.96,
       "winner_roster": 1
@@ -5545,7 +5607,7 @@
       "matchup_id": 5,
       "a_roster": 7,
       "b_roster": 8,
-      "a_owner": null,
+      "a_owner": "469960336426921984",
       "b_owner": "738609683149025280",
       "a_pts": 120.46,
       "b_pts": 148.76,
@@ -5558,7 +5620,7 @@
       "a_roster": 1,
       "b_roster": 7,
       "a_owner": "208190721998462976",
-      "b_owner": null,
+      "b_owner": "469960336426921984",
       "a_pts": 128.56,
       "b_pts": 116.9,
       "winner_roster": 1
@@ -5569,7 +5631,7 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 6,
-      "a_owner": null,
+      "a_owner": "735398543094902784",
       "b_owner": "737203839224209408",
       "a_pts": 114.48,
       "b_pts": 98.38,
@@ -5629,7 +5691,7 @@
       "matchup_id": 1,
       "a_roster": 2,
       "b_roster": 9,
-      "a_owner": null,
+      "a_owner": "735398543094902784",
       "b_owner": "730604777494437888",
       "a_pts": 102.02,
       "b_pts": 95.54,
@@ -5654,7 +5716,7 @@
       "a_roster": 5,
       "b_roster": 7,
       "a_owner": "736740179158638592",
-      "b_owner": null,
+      "b_owner": "469960336426921984",
       "a_pts": 98.48,
       "b_pts": 119.0,
       "winner_roster": 7
@@ -7602,7 +7664,7 @@
       "home_roster": 1,
       "away_roster": 2,
       "home_owner": "208190721998462976",
-      "away_owner": null,
+      "away_owner": "735398543094902784",
       "home_pts": 106.1,
       "away_pts": 77.76
     },
@@ -7613,7 +7675,7 @@
       "home_roster": 3,
       "away_roster": 7,
       "home_owner": "735662518403526656",
-      "away_owner": null,
+      "away_owner": "469960336426921984",
       "home_pts": 94.86,
       "away_pts": 100.8
     },
@@ -7656,7 +7718,7 @@
       "matchup_id": 5,
       "home_roster": 2,
       "away_roster": 9,
-      "home_owner": null,
+      "home_owner": "735398543094902784",
       "away_owner": "730604777494437888",
       "home_pts": 82.34,
       "away_pts": 114.16
@@ -7689,7 +7751,7 @@
       "matchup_id": 2,
       "home_roster": 7,
       "away_roster": 8,
-      "home_owner": null,
+      "home_owner": "469960336426921984",
       "away_owner": "738609683149025280",
       "home_pts": 104.4,
       "away_pts": 146.84
@@ -7701,7 +7763,7 @@
       "home_roster": 5,
       "away_roster": 7,
       "home_owner": "736740179158638592",
-      "away_owner": null,
+      "away_owner": "469960336426921984",
       "home_pts": 139.94,
       "away_pts": 111.4
     },
@@ -7975,12 +8037,12 @@
     {
       "owner_a": "730604777494437888",
       "owner_b": "735398543094902784",
-      "games": 4,
+      "games": 5,
       "a_wins": 2,
-      "b_wins": 2,
+      "b_wins": 3,
       "ties": 0,
-      "a_pf": 420.52,
-      "b_pf": 407.02,
+      "a_pf": 516.06,
+      "b_pf": 509.04,
       "owner_a_name": "DakotaNeto",
       "owner_b_name": "JKaf"
     },
@@ -8035,12 +8097,12 @@
     {
       "owner_a": "469960336426921984",
       "owner_b": "735398543094902784",
-      "games": 4,
-      "a_wins": 3,
-      "b_wins": 1,
+      "games": 6,
+      "a_wins": 4,
+      "b_wins": 2,
       "ties": 0,
-      "a_pf": 503.48,
-      "b_pf": 431.84,
+      "a_pf": 731.54,
+      "b_pf": 696.04,
       "owner_a_name": "dviera",
       "owner_b_name": "JKaf"
     },
@@ -8095,12 +8157,12 @@
     {
       "owner_a": "735398543094902784",
       "owner_b": "738625654446321664",
-      "games": 3,
-      "a_wins": 2,
-      "b_wins": 1,
+      "games": 5,
+      "a_wins": 3,
+      "b_wins": 2,
       "ties": 0,
-      "a_pf": 330.06,
-      "b_pf": 375.86,
+      "a_pf": 588.62,
+      "b_pf": 593.02,
       "owner_a_name": "JKaf",
       "owner_b_name": "TheBossHog24"
     },
@@ -8119,12 +8181,12 @@
     {
       "owner_a": "469960336426921984",
       "owner_b": "736740179158638592",
-      "games": 4,
-      "a_wins": 2,
+      "games": 5,
+      "a_wins": 3,
       "b_wins": 2,
       "ties": 0,
-      "a_pf": 540.44,
-      "b_pf": 480.08,
+      "a_pf": 659.44,
+      "b_pf": 578.56,
       "owner_a_name": "dviera",
       "owner_b_name": "TheHerdsman"
     },
@@ -8155,12 +8217,12 @@
     {
       "owner_a": "735398543094902784",
       "owner_b": "737203839224209408",
-      "games": 3,
-      "a_wins": 2,
+      "games": 4,
+      "a_wins": 3,
       "b_wins": 1,
       "ties": 0,
-      "a_pf": 376.3,
-      "b_pf": 393.64,
+      "a_pf": 490.78,
+      "b_pf": 492.02,
       "owner_a_name": "JKaf",
       "owner_b_name": "TerracottaAndroid"
     },
@@ -8191,12 +8253,12 @@
     {
       "owner_a": "469960336426921984",
       "owner_b": "730604777494437888",
-      "games": 3,
-      "a_wins": 2,
+      "games": 5,
+      "a_wins": 4,
       "b_wins": 1,
       "ties": 0,
-      "a_pf": 416.32,
-      "b_pf": 406.48,
+      "a_pf": 697.72,
+      "b_pf": 626.56,
       "owner_a_name": "dviera",
       "owner_b_name": "DakotaNeto"
     },
@@ -8227,12 +8289,12 @@
     {
       "owner_a": "469960336426921984",
       "owner_b": "735662518403526656",
-      "games": 4,
-      "a_wins": 2,
-      "b_wins": 2,
+      "games": 6,
+      "a_wins": 3,
+      "b_wins": 3,
       "ties": 0,
-      "a_pf": 576.44,
-      "b_pf": 517.4,
+      "a_pf": 830.04,
+      "b_pf": 736.68,
       "owner_a_name": "dviera",
       "owner_b_name": "melcampos509"
     },
@@ -8263,24 +8325,24 @@
     {
       "owner_a": "208190721998462976",
       "owner_b": "469960336426921984",
-      "games": 3,
-      "a_wins": 2,
+      "games": 4,
+      "a_wins": 3,
       "b_wins": 1,
       "ties": 0,
-      "a_pf": 439.5,
-      "b_pf": 418.82,
+      "a_pf": 568.06,
+      "b_pf": 535.72,
       "owner_a_name": "LunarMooners",
       "owner_b_name": "dviera"
     },
     {
       "owner_a": "735398543094902784",
       "owner_b": "736740179158638592",
-      "games": 3,
-      "a_wins": 1,
-      "b_wins": 2,
+      "games": 5,
+      "a_wins": 2,
+      "b_wins": 3,
       "ties": 0,
-      "a_pf": 340.16,
-      "b_pf": 355.86,
+      "a_pf": 595.46,
+      "b_pf": 590.9,
       "owner_a_name": "JKaf",
       "owner_b_name": "TheHerdsman"
     },
@@ -8335,12 +8397,12 @@
     {
       "owner_a": "735398543094902784",
       "owner_b": "735662518403526656",
-      "games": 3,
+      "games": 5,
       "a_wins": 2,
-      "b_wins": 1,
+      "b_wins": 3,
       "ties": 0,
-      "a_pf": 318.0,
-      "b_pf": 315.76,
+      "a_pf": 525.12,
+      "b_pf": 572.48,
       "owner_a_name": "JKaf",
       "owner_b_name": "melcampos509"
     },
@@ -8371,24 +8433,24 @@
     {
       "owner_a": "469960336426921984",
       "owner_b": "738609683149025280",
-      "games": 2,
+      "games": 3,
       "a_wins": 1,
-      "b_wins": 1,
+      "b_wins": 2,
       "ties": 0,
-      "a_pf": 302.88,
-      "b_pf": 213.1,
+      "a_pf": 423.34,
+      "b_pf": 361.86,
       "owner_a_name": "dviera",
       "owner_b_name": "NewtonsLaws"
     },
     {
       "owner_a": "208190721998462976",
       "owner_b": "735398543094902784",
-      "games": 2,
-      "a_wins": 1,
+      "games": 3,
+      "a_wins": 2,
       "b_wins": 1,
       "ties": 0,
-      "a_pf": 203.08,
-      "b_pf": 205.4,
+      "a_pf": 348.04,
+      "b_pf": 300.36,
       "owner_a_name": "LunarMooners",
       "owner_b_name": "JKaf"
     },
@@ -8419,12 +8481,12 @@
     {
       "owner_a": "469960336426921984",
       "owner_b": "738625654446321664",
-      "games": 3,
+      "games": 5,
       "a_wins": 1,
-      "b_wins": 2,
+      "b_wins": 4,
       "ties": 0,
-      "a_pf": 408.54,
-      "b_pf": 419.2,
+      "a_pf": 604.36,
+      "b_pf": 685.3,
       "owner_a_name": "dviera",
       "owner_b_name": "TheBossHog24"
     },
@@ -8455,12 +8517,12 @@
     {
       "owner_a": "735398543094902784",
       "owner_b": "738609683149025280",
-      "games": 3,
+      "games": 4,
       "a_wins": 0,
-      "b_wins": 3,
+      "b_wins": 4,
       "ties": 0,
-      "a_pf": 302.3,
-      "b_pf": 352.18,
+      "a_pf": 397.52,
+      "b_pf": 498.58,
       "owner_a_name": "JKaf",
       "owner_b_name": "NewtonsLaws"
     },
@@ -8491,12 +8553,12 @@
     {
       "owner_a": "469960336426921984",
       "owner_b": "737203839224209408",
-      "games": 2,
-      "a_wins": 0,
+      "games": 4,
+      "a_wins": 2,
       "b_wins": 2,
       "ties": 0,
-      "a_pf": 240.36,
-      "b_pf": 284.94,
+      "a_pf": 547.34,
+      "b_pf": 555.96,
       "owner_a_name": "dviera",
       "owner_b_name": "TerracottaAndroid"
     },
@@ -8525,6 +8587,18 @@
       "owner_b_name": "Nguyensanityyy"
     },
     {
+      "owner_a": "735398543094902784",
+      "owner_b": "971886562126381056",
+      "games": 2,
+      "a_wins": 1,
+      "b_wins": 1,
+      "ties": 0,
+      "a_pf": 244.64,
+      "b_pf": 243.88,
+      "owner_a_name": "JKaf",
+      "owner_b_name": "Nguyensanityyy"
+    },
+    {
       "owner_a": "730604777494437888",
       "owner_b": "971886562126381056",
       "games": 5,
@@ -8546,6 +8620,18 @@
       "a_pf": 497.08,
       "b_pf": 536.68,
       "owner_a_name": "TerracottaAndroid",
+      "owner_b_name": "Nguyensanityyy"
+    },
+    {
+      "owner_a": "469960336426921984",
+      "owner_b": "971886562126381056",
+      "games": 1,
+      "a_wins": 1,
+      "b_wins": 0,
+      "ties": 0,
+      "a_pf": 136.04,
+      "b_pf": 88.46,
+      "owner_a_name": "dviera",
       "owner_b_name": "Nguyensanityyy"
     },
     {

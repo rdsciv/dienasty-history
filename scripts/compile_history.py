@@ -47,32 +47,25 @@ def season_files(season: str, lid: str) -> dict[str, Path]:
     }
 
 
-def parse_bracket_places(winners: list[dict]) -> dict[int, int]:
-    """Map roster_id -> place from winners bracket."""
+def parse_bracket_places(winners: list[dict], losers: list[dict]) -> dict[int, int]:
+    """Map roster_id -> place from winners + losers brackets."""
     places: dict[int, int] = {}
-    if not winners:
-        return places
-    champ = [g for g in winners if g.get("p") == 1]
-    third = [g for g in winners if g.get("p") == 3]
-    fifth = [g for g in winners if g.get("p") == 5]
-    if champ:
-        g = champ[0]
-        if g.get("w") is not None:
-            places[int(g["w"])] = 1
-        if g.get("l") is not None:
-            places[int(g["l"])] = 2
-    if third:
-        g = third[0]
-        if g.get("w") is not None:
-            places[int(g["w"])] = 3
-        if g.get("l") is not None:
-            places[int(g["l"])] = 4
-    if fifth:
-        g = fifth[0]
-        if g.get("w") is not None:
-            places[int(g["w"])] = 5
-        if g.get("l") is not None:
-            places[int(g["l"])] = 6
+
+    def take(games: list[dict], p: int, win_place: int, lose_place: int) -> None:
+        for g in games:
+            if g.get("p") != p:
+                continue
+            if g.get("w") is not None:
+                places[int(g["w"])] = win_place
+            if g.get("l") is not None:
+                places[int(g["l"])] = lose_place
+            return
+
+    take(winners or [], 1, 1, 2)
+    take(winners or [], 3, 3, 4)
+    take(winners or [], 5, 5, 6)
+    take(losers or [], 1, 7, 8)
+    take(losers or [], 3, 9, 10)
     return places
 
 
@@ -86,6 +79,7 @@ def main() -> None:
     playoff_games: list[dict] = []
     seasons_meta: list[dict] = []
     tx_rows: list[dict] = []
+    prev_owner_by_roster: dict[int, str] = {}
 
     for entry in chain:
         season = entry["season"]
@@ -100,6 +94,7 @@ def main() -> None:
         rosters = json.loads(files["rosters"].read_text())
         matchups = json.loads(files["matchups"].read_text()) if files["matchups"].exists() else {}
         winners = json.loads(files["winners"].read_text()) if files["winners"].exists() else []
+        losers = json.loads(files["losers"].read_text()) if files["losers"].exists() else []
         txs = json.loads(files["transactions"].read_text()) if files["transactions"].exists() else {}
 
         settings = league.get("settings") or {}
@@ -113,9 +108,16 @@ def main() -> None:
 
         user_by_id = {u["user_id"]: u for u in users}
         roster_by_id = {int(r["roster_id"]): r for r in rosters}
-        owner_of_roster = {
-            int(r["roster_id"]): r.get("owner_id") for r in rosters if r.get("owner_id")
-        }
+        owner_of_roster: dict[int, str] = {}
+        inferred_owners: set[int] = set()
+        for r in rosters:
+            rid = int(r["roster_id"])
+            oid = r.get("owner_id") or prev_owner_by_roster.get(rid)
+            if oid:
+                owner_of_roster[rid] = oid
+                if not r.get("owner_id") and prev_owner_by_roster.get(rid):
+                    inferred_owners.add(rid)
+                prev_owner_by_roster[rid] = oid
 
         for u in users:
             uid = u["user_id"]
@@ -264,7 +266,11 @@ def main() -> None:
                         rec["all_play_ties"] += 1
 
         season_games_so_far = max((r["games"] for r in roster_reg.values()), default=0)
-        places = parse_bracket_places(winners or []) if league_status == "complete" and season_games_so_far else {}
+        places = (
+            parse_bracket_places(winners or [], losers or [])
+            if league_status == "complete" and season_games_so_far
+            else {}
+        )
         # seed by reconstructed record then PF
         seeded = sorted(
             roster_by_id.keys(),
@@ -355,8 +361,13 @@ def main() -> None:
         )
 
         for rid, roster in roster_by_id.items():
-            oid = roster.get("owner_id")
+            oid = owner_of_roster.get(rid) or roster.get("owner_id")
             user = user_by_id.get(oid or "")
+            if oid and oid in owners:
+                user = user or {
+                    "display_name": owners[oid]["display_name"],
+                    "metadata": {},
+                }
             md = (user or {}).get("metadata") or {}
             rs = roster.get("settings") or {}
             rec = roster_reg[rid]
@@ -406,8 +417,14 @@ def main() -> None:
                     "runner_up": places.get(rid) == 2,
                     "trades": trades_by_roster.get(rid, 0),
                     "complete": complete,
+                    "inferred_owner": rid in inferred_owners,
                 }
             )
+
+    for row in team_seasons:
+        oid = row.get("owner_id")
+        if oid and oid in owners:
+            row["owner"] = owners[oid]["display_name"]
 
     # H2H
     h2h_map: dict[tuple[str, str], dict] = {}

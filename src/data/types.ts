@@ -98,6 +98,7 @@ export type TeamSeason = {
   runner_up: boolean
   trades: number
   complete: boolean
+  inferred_owner?: boolean
 }
 
 export type AllTime = {
