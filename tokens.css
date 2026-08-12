@@ -1,0 +1,61 @@
+/* Hallmark · macrostructure: Stat-Led · tone: utilitarian sports-desk · theme: Almanac
+ * genre: editorial · nav: N6 Newspaper masthead · footer: Ft4 Dense colophon
+ * H4 knobs: number=tabular-display, qualifier=below, secondary=row-of-four
+ * N6 knobs: issue=above, wordmark=3xl, rule=double
+ * enrichment: none · audience: DieNasty owners · use: read league history
+ * paper-band: light · display-style: roman-serif · accent-hue: warm
+ */
+:root {
+  --color-paper: oklch(96.4% 0.014 88);
+  --color-paper-2: oklch(93.2% 0.016 86);
+  --color-paper-3: oklch(89.5% 0.018 84);
+  --color-rule: oklch(78% 0.02 70);
+  --color-neutral: oklch(52% 0.02 55);
+  --color-muted: oklch(38% 0.022 48);
+  --color-ink: oklch(21% 0.028 40);
+  --color-accent: oklch(44% 0.14 28);
+  --color-accent-2: oklch(38% 0.07 160);
+  --color-focus: oklch(48% 0.16 28);
+  --color-good: oklch(42% 0.09 150);
+  --color-bad: oklch(46% 0.13 25);
+  --color-champ: oklch(62% 0.13 80);
+
+  --font-display: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --font-body: "IBM Plex Sans", ui-sans-serif, sans-serif;
+  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
+
+  --text-xs: 0.72rem;
+  --text-sm: 0.8125rem;
+  --text-base: 1rem;
+  --text-md: 1.2rem;
+  --text-lg: 1.5rem;
+  --text-xl: 1.875rem;
+  --text-2xl: 2.35rem;
+  --text-3xl: 3rem;
+  --text-display: clamp(3.25rem, 8vw + 1rem, 6.5rem);
+  --text-display-s: clamp(2rem, 4vw + 0.75rem, 3.25rem);
+
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4.5rem;
+
+  --measure: 62ch;
+  --page: min(1180px, calc(100% - 2 * clamp(1rem, 4vw, 1.75rem)));
+  --radius: 0;
+  --rule: 1px solid var(--color-rule);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.55, 0, 1, 0.45);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 140ms;
+  --dur: 220ms;
+
+  --ts-chart-fg: var(--color-ink);
+  --ts-chart-bg: var(--color-paper);
+  --ts-chart-grid: color-mix(in oklch, var(--color-rule) 70%, transparent);
+}

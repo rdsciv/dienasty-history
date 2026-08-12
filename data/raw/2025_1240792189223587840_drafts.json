@@ -1,0 +1,116 @@
+[
+  {
+    "created": 1753488489808,
+    "creators": [
+      "208190721998462976"
+    ],
+    "draft_id": "1254625296540258304",
+    "draft_order": {
+      "1102660895605411840": 1,
+      "208190721998462976": 3,
+      "730599737610350592": 10,
+      "730604777494437888": 2,
+      "735662518403526656": 5,
+      "736740179158638592": 6,
+      "737203839224209408": 7,
+      "738609683149025280": 9,
+      "738625654446321664": 8,
+      "971886562126381056": 4
+    },
+    "last_message_id": "1256137579246399488",
+    "last_message_time": 1753849046102,
+    "last_picked": 1753849045208,
+    "league_id": "1240792189223587840",
+    "metadata": {
+      "description": "",
+      "name": "DieNasty",
+      "scoring_type": "dynasty_std"
+    },
+    "season": "2025",
+    "season_type": "regular",
+    "settings": {
+      "alpha_sort": 0,
+      "autopause_enabled": 0,
+      "autopause_end_time": 900,
+      "autopause_start_time": 230,
+      "autostart": 1,
+      "cpu_autopick": 1,
+      "enforce_position_limits": 1,
+      "nomination_timer": 10,
+      "pick_timer": 0,
+      "player_type": 0,
+      "reversal_round": 0,
+      "rounds": 3,
+      "slots_bn": 10,
+      "slots_def": 1,
+      "slots_flex": 1,
+      "slots_k": 1,
+      "slots_qb": 1,
+      "slots_rb": 2,
+      "slots_te": 1,
+      "slots_wr": 3,
+      "teams": 10
+    },
+    "sport": "nfl",
+    "start_time": 1753489822261,
+    "status": "complete",
+    "type": "snake"
+  },
+  {
+    "created": 1750190420017,
+    "creators": [
+      "208190721998462976"
+    ],
+    "draft_id": "1240792189227778048",
+    "draft_order": {
+      "1102660895605411840": 5,
+      "208190721998462976": 1,
+      "730599737610350592": 9,
+      "730604777494437888": 2,
+      "735662518403526656": 4,
+      "736740179158638592": 8,
+      "737203839224209408": 3,
+      "738609683149025280": 6,
+      "738625654446321664": 10,
+      "971886562126381056": 7
+    },
+    "last_message_id": "1254334033836392448",
+    "last_message_time": 1753419047367,
+    "last_picked": 1753419046228,
+    "league_id": "1240792189223587840",
+    "metadata": {
+      "description": "",
+      "name": "DieNasty",
+      "scoring_type": "dynasty_std"
+    },
+    "season": "2025",
+    "season_type": "regular",
+    "settings": {
+      "alpha_sort": 0,
+      "autopause_enabled": 0,
+      "autopause_end_time": 900,
+      "autopause_start_time": 230,
+      "autostart": 1,
+      "cpu_autopick": 1,
+      "enforce_position_limits": 1,
+      "nomination_timer": 10,
+      "pick_timer": 1800,
+      "player_type": 1,
+      "reversal_round": 0,
+      "rounds": 3,
+      "slots_bn": 10,
+      "slots_def": 1,
+      "slots_flex": 1,
+      "slots_k": 1,
+      "slots_qb": 1,
+      "slots_rb": 2,
+      "slots_te": 1,
+      "slots_wr": 3,
+      "teams": 10
+    },
+    "sport": "nfl",
+    "start_time": 1753315214072,
+    "status": "complete",
+    "type": "linear"
+  }
+]

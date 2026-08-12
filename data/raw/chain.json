@@ -1,0 +1,31 @@
+{
+  "league": "DieNasty",
+  "platform": "sleeper",
+  "seasons": [
+    {
+      "league_id": "735324790000373760",
+      "season": "2021"
+    },
+    {
+      "league_id": "784551515133165568",
+      "season": "2022"
+    },
+    {
+      "league_id": "971886079643103232",
+      "season": "2023"
+    },
+    {
+      "league_id": "1103127196794810368",
+      "season": "2024"
+    },
+    {
+      "league_id": "1240792189223587840",
+      "season": "2025"
+    },
+    {
+      "league_id": "1347079141551247360",
+      "season": "2026"
+    }
+  ],
+  "source": "https://api.sleeper.app/v1"
+}

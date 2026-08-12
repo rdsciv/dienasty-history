@@ -1,0 +1,55 @@
+[
+  {
+    "created": 1629677601142,
+    "creators": [
+      "208190721998462976"
+    ],
+    "draft_id": "735324790990213120",
+    "draft_order": {
+      "208190721998462976": 2,
+      "469960336426921984": 6,
+      "730604777494437888": 10,
+      "735398543094902784": 7,
+      "735662518403526656": 3,
+      "736449680644382720": 8,
+      "736740179158638592": 4,
+      "737203839224209408": 5,
+      "738609683149025280": 1,
+      "738625654446321664": 9
+    },
+    "last_message_id": "741495844871786496",
+    "last_message_time": 1631148895045,
+    "last_picked": 1631148853248,
+    "league_id": "735324790000373760",
+    "metadata": {
+      "description": "",
+      "name": "DieNasty",
+      "scoring_type": "dynasty_std"
+    },
+    "season": "2021",
+    "season_type": "regular",
+    "settings": {
+      "alpha_sort": 0,
+      "cpu_autopick": 1,
+      "enforce_position_limits": 1,
+      "nomination_timer": 10,
+      "pick_timer": 30,
+      "player_type": 0,
+      "reversal_round": 0,
+      "rounds": 23,
+      "slots_bn": 10,
+      "slots_def": 1,
+      "slots_flex": 1,
+      "slots_k": 1,
+      "slots_qb": 1,
+      "slots_rb": 2,
+      "slots_te": 1,
+      "slots_wr": 3,
+      "teams": 10
+    },
+    "sport": "nfl",
+    "start_time": 1631145647775,
+    "status": "complete",
+    "type": "snake"
+  }
+]
